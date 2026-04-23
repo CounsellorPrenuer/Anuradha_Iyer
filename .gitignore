@@ -1,0 +1,12 @@
+_extract/
+*.zip
+*.docx
+*_extracted.txt
+.env
+node_modules/
+.sanity/
+sanity/
+sanity.config.js
+sanity.cli.js
+schema/
+cms/
